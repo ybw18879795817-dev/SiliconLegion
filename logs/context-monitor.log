@@ -878,3 +878,9 @@
 [2026-02-01 16:30:00] 获取状态失败: [Errno 2] No such file or directory: '/opt/homebrew/bin/clawdbot'
 === 📊 上下文监控任务 (16:30:00) ===
 ❌ 无法获取会话数据
+[2026-02-01 16:35:00] 获取状态失败: [Errno 2] No such file or directory: '/opt/homebrew/bin/clawdbot'
+=== 📊 上下文监控任务 (16:35:00) ===
+❌ 无法获取会话数据
+[2026-02-01 16:40:00] 获取状态失败: [Errno 2] No such file or directory: '/opt/homebrew/bin/clawdbot'
+=== 📊 上下文监控任务 (16:40:00) ===
+❌ 无法获取会话数据
