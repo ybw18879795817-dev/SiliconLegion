@@ -1,0 +1,5 @@
+#!/bin/bash
+# 全局命令: idea
+# 放在 ~/bin/ 或 /usr/local/bin/ 下
+
+python3 ~/SiliconLegion/skills/active/idea.py "$@"

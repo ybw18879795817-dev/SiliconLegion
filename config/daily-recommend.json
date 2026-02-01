@@ -1,0 +1,15 @@
+{
+  "keywords": [
+    "ai agent automation",
+    "autonomous coding agent",
+    "video automation ffmpeg",
+    "social media automation bot"
+  ],
+  "search": {
+    "per_keyword": 3,
+    "max_desc_length": 50
+  },
+  "feishu": {
+    "webhook_url": "https://open.feishu.cn/open-apis/bot/v2/hook/3350a63d-b230-4d8e-ba99-39dbb19d204f"
+  }
+}

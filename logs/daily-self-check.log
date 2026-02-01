@@ -1,0 +1,55 @@
+[2026-01-30 17:58:29] ========== 自检报告 - 2026-01-30 ==========
+[2026-01-30 17:58:29] 1. 检查定时任务日志...
+[2026-01-30 17:58:29]    ✅ 所有定时任务正常
+[2026-01-30 17:58:29] 2. 检查 memory...
+[2026-01-30 17:58:29]    📁 待处理: ['mistakes.md']
+[2026-01-30 17:58:29] 3. 检查 skills...
+[2026-01-30 17:58:29]    🛠️ 已封装 skills: 2 个
+[2026-01-30 17:58:29]       - candidate
+[2026-01-30 17:58:29]       - github-daily-recommend
+[2026-01-30 17:58:29] 4. Builder 检查进化建议...
+[2026-01-30 17:58:29] ========== 自检完成 ==========
+[2026-01-30 17:59:10] ========== 自检报告 - 2026-01-30 ==========
+[2026-01-30 17:59:10] 1. 检查定时任务日志...
+[2026-01-30 17:59:10]    ✅ 所有定时任务正常
+[2026-01-30 17:59:10] 2. 检查 memory...
+[2026-01-30 17:59:10]    📁 待处理: ['mistakes.md']
+[2026-01-30 17:59:10] 3. 检查 skills...
+[2026-01-30 17:59:10]    🛠️ 已封装 skills: 2 个
+[2026-01-30 17:59:10]       - candidate
+[2026-01-30 17:59:10]       - github-daily-recommend
+[2026-01-30 17:59:10] 4. Builder 检查进化建议...
+[2026-01-30 17:59:10] ========== 自检完成 ==========
+[2026-01-30 18:12:47] ========== 自检报告 - 2026-01-30 ==========
+[2026-01-30 18:12:47] 1. 检查定时任务日志...
+[2026-01-30 18:12:47]    ✅ 所有定时任务正常
+[2026-01-30 18:12:47] 2. 检查 memory...
+[2026-01-30 18:12:47]    📁 待处理: ['mistakes.md']
+[2026-01-30 18:12:47] 3. 检查 skills...
+[2026-01-30 18:12:47]    🛠️ 已封装 skills: 2 个
+[2026-01-30 18:12:47]       - candidate
+[2026-01-30 18:12:47]       - github-daily-recommend
+[2026-01-30 18:12:47] 4. Builder 检查进化建议...
+[2026-01-30 18:12:47] ========== 自检完成 ==========
+=== 🛡️ 每日自检任务入队 (2026-01-31 08:00:00.349308) ===
+Traceback (most recent call last):
+  File "/Users/darwindylan1haoji/SiliconLegion/scripts/daily-self-check.py", line 31, in <module>
+    main()
+  File "/Users/darwindylan1haoji/SiliconLegion/scripts/daily-self-check.py", line 20, in main
+    queue = JobQueue()
+  File "/Users/darwindylan1haoji/SiliconLegion/src/infrastructure/task_queue.py", line 25, in __init__
+    self._init_db()
+  File "/Users/darwindylan1haoji/SiliconLegion/src/infrastructure/task_queue.py", line 29, in _init_db
+    conn = sqlite3.connect(self.db_path)
+sqlite3.OperationalError: unable to open database file
+=== 🛡️ 每日自检任务入队 (2026-02-01 08:00:00.582328) ===
+Traceback (most recent call last):
+  File "/Users/darwindylan1haoji/SiliconLegion/scripts/daily-self-check.py", line 31, in <module>
+    main()
+  File "/Users/darwindylan1haoji/SiliconLegion/scripts/daily-self-check.py", line 20, in main
+    queue = JobQueue()
+  File "/Users/darwindylan1haoji/SiliconLegion/src/infrastructure/task_queue.py", line 25, in __init__
+    self._init_db()
+  File "/Users/darwindylan1haoji/SiliconLegion/src/infrastructure/task_queue.py", line 29, in _init_db
+    conn = sqlite3.connect(self.db_path)
+sqlite3.OperationalError: unable to open database file
