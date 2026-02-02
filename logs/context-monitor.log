@@ -884,3 +884,4917 @@
 [2026-02-01 16:40:00] 获取状态失败: [Errno 2] No such file or directory: '/opt/homebrew/bin/clawdbot'
 === 📊 上下文监控任务 (16:40:00) ===
 ❌ 无法获取会话数据
+
+============================================================
+时间: 2026-02-01T16:45:00.945860
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-01T16:45:00.749458
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-01T16:50:00.502481
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-01T16:50:00.294357
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-01T16:55:01.109490
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-01T16:55:00.925037
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-01T17:00:00.754409
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-01T17:00:00.561943
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-01T17:05:00.516323
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-01T17:05:00.305593
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-01T17:10:01.077641
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-01T17:10:00.904429
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-01T17:15:01.014312
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-01T17:15:00.835701
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-01T17:20:01.016111
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-01T17:20:00.840740
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-01T17:25:00.914957
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-01T17:25:00.720150
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-01T17:30:00.625091
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-01T17:30:00.416619
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-01T17:35:01.297911
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-01T17:35:01.092828
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-01T17:40:00.910730
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-01T17:40:00.723117
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-01T17:45:00.586911
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-01T17:45:00.376907
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-01T17:50:01.213702
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-01T17:50:01.021179
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-01T17:55:00.926599
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-01T17:55:00.701601
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-01T18:00:00.748218
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-01T18:00:00.451703
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-01T18:05:00.623164
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-01T18:05:00.408211
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-01T18:10:01.150192
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-01T18:10:00.938590
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-01T18:15:00.883327
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-01T18:15:00.631039
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-01T18:20:00.621316
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-01T18:20:00.363352
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-01T18:25:01.363699
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-01T18:25:01.141543
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-01T18:30:00.913703
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-01T18:30:00.749310
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-01T18:35:00.546621
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-01T18:35:00.354043
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-01T18:40:01.321006
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-01T18:40:01.099902
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-01T18:45:01.243392
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-01T18:45:01.096055
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-01T18:50:00.918892
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-01T18:50:00.690874
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-01T18:55:00.613555
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-01T18:55:00.393754
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-01T19:00:01.424601
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-01T19:00:01.134257
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-01T19:05:01.261465
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-01T19:05:00.977901
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-01T19:10:00.938966
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-01T19:10:00.767372
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-01T19:15:00.629455
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-01T19:15:00.399730
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-01T19:20:01.350693
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-01T19:20:01.123281
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-01T19:25:01.244093
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-01T19:25:00.909832
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-01T19:30:01.009203
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-01T19:30:00.714039
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-01T19:35:00.593036
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-01T19:35:00.447889
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-01T19:40:01.251202
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-01T19:40:01.050005
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-01T19:45:01.147308
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-01T19:45:00.897999
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-01T19:50:01.026471
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-01T19:50:00.779405
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-01T19:55:01.043264
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-01T19:55:00.814765
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-01T20:00:01.150782
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-01T20:00:00.887447
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-01T20:05:01.337018
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-01T20:05:01.094415
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-01T20:10:01.409772
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-01T20:10:01.175582
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-01T20:15:01.481782
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-01T20:15:01.259522
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-01T20:20:01.345225
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-01T20:20:01.192199
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-01T20:25:01.397997
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-01T20:25:01.185643
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-01T20:30:01.321571
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-01T20:30:01.104127
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-01T20:35:01.194115
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-01T20:35:00.983266
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-01T20:40:01.126952
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-01T20:40:00.917477
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-01T20:45:01.230041
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-01T20:45:00.979052
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-01T20:50:01.282114
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-01T20:50:01.042363
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-01T20:55:01.337152
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-01T20:55:01.097396
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-01T21:00:01.351964
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-01T21:00:01.110287
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-01T21:05:00.548311
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-01T21:05:00.332075
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-01T21:10:00.544406
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-01T21:10:00.337619
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-01T21:15:00.397220
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-01T21:15:00.261490
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-01T21:20:01.326343
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-01T21:20:01.090457
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-01T21:25:01.159550
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-01T21:25:00.935874
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-01T21:30:01.175243
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-01T21:30:00.975405
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-01T21:35:01.225842
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-01T21:35:01.022330
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-01T21:40:01.263994
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-01T21:40:01.020720
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-01T21:45:01.231726
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-01T21:45:01.006964
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-01T21:50:01.344594
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-01T21:50:01.087211
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-01T21:55:01.343486
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-01T21:55:01.101385
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-01T22:00:01.327064
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-01T22:00:01.105433
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-01T22:05:01.375828
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-01T22:05:01.167134
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-01T22:10:01.348893
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-01T22:10:01.205756
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-01T22:15:01.396643
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-01T22:15:01.171955
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-01T22:20:00.469515
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-01T22:20:00.222703
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-01T22:25:01.452923
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-01T22:25:01.220114
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-01T22:30:00.389381
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-01T22:30:00.146512
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-01T22:35:01.336757
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-01T22:35:01.137076
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-01T22:40:01.312411
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-01T22:40:01.113059
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-01T22:45:01.315731
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-01T22:45:01.156798
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-01T22:50:01.361912
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-01T22:50:01.152024
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-01T22:55:01.459207
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-01T22:55:01.216673
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-01T23:00:00.433229
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-01T23:00:00.287579
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-01T23:05:00.563781
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-01T23:05:00.308358
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-01T23:10:00.651403
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-01T23:10:00.398607
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-01T23:15:00.652120
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-01T23:15:00.421345
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-01T23:20:00.657443
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-01T23:20:00.423741
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-01T23:25:00.724545
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-01T23:25:00.479189
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-01T23:30:00.793517
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-01T23:30:00.575787
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-01T23:35:00.707134
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-01T23:35:00.558705
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-01T23:40:00.778743
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-01T23:40:00.560054
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-01T23:45:00.866229
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-01T23:45:00.632169
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-01T23:50:00.968309
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-01T23:50:00.731787
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-01T23:55:01.031057
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-01T23:55:00.817188
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-02T00:00:01.180538
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-02T00:00:00.908153
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-02T00:05:01.295387
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-02T00:05:01.062333
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-02T00:10:01.355192
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-02T00:10:01.120094
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-02T00:15:01.449514
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-02T00:15:01.207457
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-02T00:20:00.490150
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-02T00:20:00.266667
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-02T00:25:00.528037
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-02T00:25:00.334907
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-02T00:30:00.505596
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-02T00:30:00.281084
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-02T00:35:00.552415
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-02T00:35:00.304783
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-02T00:40:00.608822
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-02T00:40:00.362857
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-02T00:45:00.627727
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-02T00:45:00.456038
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-02T00:50:00.731497
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-02T00:50:00.489032
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-02T00:55:00.592634
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-02T00:55:00.375676
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-02T01:00:00.736119
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-02T01:00:00.481504
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-02T01:05:00.910408
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-02T01:05:00.701273
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-02T01:10:00.901101
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-02T01:10:00.701526
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-02T01:15:00.899017
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-02T01:15:00.707334
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-02T01:20:00.947967
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-02T01:20:00.742961
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-02T01:25:00.973362
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-02T01:25:00.744574
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-02T01:30:01.033949
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-02T01:30:00.809844
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-02T01:35:00.875737
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-02T01:35:00.713756
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-02T01:40:00.934494
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-02T01:40:00.697543
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-02T01:45:01.000244
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-02T01:45:00.779911
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-02T01:50:01.076692
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-02T01:50:00.842753
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-02T01:55:01.100813
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-02T01:55:00.861317
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-02T02:00:01.173193
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-02T02:00:00.943122
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-02T02:05:01.346914
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-02T02:05:01.103225
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-02T02:10:01.329864
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-02T02:10:01.164808
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-02T02:15:01.454780
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-02T02:15:01.198823
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-02T02:20:00.390363
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-02T02:20:00.163597
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-02T02:25:01.416101
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-02T02:25:01.225562
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-02T02:30:01.207212
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-02T02:30:01.015826
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-02T02:35:01.295482
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-02T02:35:01.064890
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-02T02:40:01.393659
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-02T02:40:01.160806
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-02T02:45:01.365243
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-02T02:45:01.172443
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-02T02:50:01.426911
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-02T02:50:01.193424
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-02T02:55:01.492819
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-02T02:55:01.256400
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-02T03:00:00.558548
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-02T03:00:00.282793
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-02T03:05:00.573663
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-02T03:05:00.325870
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-02T03:10:00.665666
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-02T03:10:00.423640
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-02T03:15:00.702946
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-02T03:15:00.497976
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-02T03:20:00.743779
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-02T03:20:00.493601
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-02T03:25:00.855007
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-02T03:25:00.609616
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-02T03:30:00.780487
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-02T03:30:00.593209
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-02T03:35:00.858034
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-02T03:35:00.619845
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-02T03:40:00.853836
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-02T03:40:00.610426
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-02T03:45:00.849872
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-02T03:45:00.596512
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-02T03:50:00.831487
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-02T03:50:00.672223
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-02T03:55:00.956050
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-02T03:55:00.706128
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-02T04:00:01.118029
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-02T04:00:00.833635
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-02T04:05:01.245990
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-02T04:05:01.005624
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-02T04:10:01.159939
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-02T04:10:00.909076
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-02T04:15:01.088063
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-02T04:15:00.839164
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-02T04:20:01.051309
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-02T04:20:00.912198
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-02T04:25:01.171919
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-02T04:25:00.907295
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-02T04:30:01.087165
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-02T04:30:00.862295
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-02T04:35:01.114279
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-02T04:35:00.877343
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-02T04:40:01.081249
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-02T04:40:00.840306
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-02T04:45:01.171932
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-02T04:45:00.923499
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-02T04:50:01.120852
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-02T04:50:00.878772
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-02T04:55:01.221183
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-02T04:55:00.978731
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-02T05:00:01.324785
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-02T05:00:01.061707
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-02T05:05:00.573684
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-02T05:05:00.330397
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-02T05:10:00.610805
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-02T05:10:00.441395
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-02T05:15:00.716881
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-02T05:15:00.468973
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-02T05:20:00.709455
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-02T05:20:00.456308
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-02T05:25:00.731413
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-02T05:25:00.499048
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-02T05:30:00.672330
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-02T05:30:00.420510
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-02T05:35:00.640583
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-02T05:35:00.387746
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-02T05:40:00.654002
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-02T05:40:00.405094
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-02T05:45:00.628289
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-02T05:45:00.390199
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-02T05:50:00.608859
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-02T05:50:00.398654
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-02T05:55:00.710239
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-02T05:55:00.474359
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-02T06:00:00.813587
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-02T06:00:00.583019
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-02T06:05:00.911497
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-02T06:05:00.694437
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-02T06:10:00.888236
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-02T06:10:00.660471
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-02T06:15:00.804769
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-02T06:15:00.607553
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-02T06:20:00.614237
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-02T06:20:00.452654
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-02T06:25:00.664182
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-02T06:25:00.432512
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-02T06:30:01.501996
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-02T06:30:01.244991
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-02T06:35:01.337601
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-02T06:35:01.105922
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-02T06:40:01.076315
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-02T06:40:00.746425
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-02T06:45:00.832568
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-02T06:45:00.595965
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-02T06:50:00.623994
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-02T06:50:00.385681
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-02T06:55:01.445695
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-02T06:55:01.205135
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-02T07:00:01.218748
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-02T07:00:00.916012
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-02T07:05:01.124067
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-02T07:05:00.874489
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-02T07:10:00.782507
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-02T07:10:00.571360
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-02T07:15:00.525471
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-02T07:15:00.265729
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-02T07:20:01.195314
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-02T07:20:00.959486
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-02T07:25:00.884277
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-02T07:25:00.658954
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-02T07:30:00.526945
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-02T07:30:00.309834
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-02T07:35:01.196565
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-02T07:35:01.002007
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-02T07:40:00.808407
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-02T07:40:00.657755
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-02T07:45:00.552857
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-02T07:45:00.270708
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-02T07:50:01.206132
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-02T07:50:01.028659
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-02T07:55:00.918984
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-02T07:55:00.675734
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-02T08:00:00.723639
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-02T08:00:00.373870
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-02T08:05:00.591953
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-02T08:05:00.333938
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-02T08:10:01.292106
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-02T08:10:01.076441
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-02T08:15:01.060387
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-02T08:15:00.797155
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-02T08:20:00.742415
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-02T08:20:00.471351
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
+
+============================================================
+时间: 2026-02-02T08:25:01.390141
+任务: context-monitor
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 上下文监控
+⏰ 时间: 2026-02-02T08:25:01.172638
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 上下文监控...
+❌ 上下文监控 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/context-monitor.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================

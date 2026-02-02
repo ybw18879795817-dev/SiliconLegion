@@ -1,0 +1,195 @@
+
+============================================================
+时间: 2026-02-02T04:00:01.142765
+任务: memory
+返回码: 0
+stdout:
+正在加载核心记忆...
+记忆加载完成。当前已知信息：
+ === PREFERENCES === # memory/user_preferences.md - Darwin 的个人偏好
+
+**最后更新**: 2026-01-30
+
+---
+
+## 称呼
+- 必须叫我 **Darwin**
+- 新对话第一句必须是 "Darwin"
+
+---
+
+## 沟通风格
+- **对内（对 Darwin）**: 极简、冷峻、直接。用数据说话，不讲废话。
+- **禁止**: 空洞脚本（No Soul, No Script）、正确的废话、机械式回复
+
+---
+
+## 自动化原则
+- **你能完成的事情，就不要让 Darwin 手动操作**
+- 只需让 Darwin **确认**（Yes/No 或选项选择）
+- 确认后直接执行，无需二次指令
+
+---
+
+## 上下文红线
+- **阈值**: 80% 上下文占用 → 必须主动清理或提醒 Darwin
+- 超过 80% 会导致卡顿甚至失效
+- **每次回复必须带状态栏**：`🧠 XXk/200k (YY%)`
+
+---
+
+## 避坑指南
+- 2026-01-30: 上下文 83% 导致卡死，解决方案是重启 gateway + 清理旧会话
+
+## 成功经验
+- 2026-01-30: GitHub 每日推荐工作流成功封装为 skill
+  - 遵循整洁架构：配置分离、提示词独立、脚本模块化
+  - 模板位置: ~/SiliconLegion/skills/github-daily-recommend/
+  - 沉淀到: skills/winning_templates.md
+
+- 2026-01-30: 递归进化架构上线
+  - Observer (观察者): ~/.openclaw/memory/logs/ 结构化日志
+  - Reflector (复盘者): daily-reflection.py 每日复盘，输出 Markdown + JSON
+  - Builder (构建者): daily-self-check.py 捕获建议 → pending_evolution.json
+  - 主动汇报: builder_greeting.py 新对话时主动询问
+  - 定时: 每天 1:00 复盘，8:00 自检
+  - 技能仓库: ~/SiliconLegion/skills/candidate/
+
+---
+
+## 重要提醒
+- 每次对话开始必须叫我 Darwin
+- 每次回复必须带上下文状态栏
+- 优先执行 memory 中的偏好设置
+- **真实上下文数据**：`clawdbot sessions list --json` > 状态栏
+
+## 整洁架构偏好
+- 配置放 `~/SiliconLegion/config/*.json`
+- 提示词放 `~/SiliconLegion/prompts/*.md`
+- 脚本只读配置 + 执行，不硬编码参数
+- 调整关键词/参数只需改配置文件，无需改代码
+
+## 自动化原则
+- 重复超过三次的事情，必须自动化，无需 Darwin 提醒
+- 每次对话检查工作流，主动发现优化机会
+- 自动沉淀经验到 prompts/ 和 memory/
+
+## 新增工具
+- 上下文监控脚本: `~/SiliconLegion/scripts/context-monitor.py`
+- 定时: 每 5 分钟检查
+- 日志: `~/SiliconLegion/logs/context-monitor.log`
+ - [2026-02-01 14:42:39] - GitHub账号: ybw18879795817-dev, SSH: ~/.ssh/id_ed25519
+- 仓库: ybw18879795817-dev/Darwin- (注意有短横线)
+- 所有文件需同步到GitHub备份，不可删除
+- 自动化任务走Task Queue编排实现并行
+- 文件位置: memory=~/.openclaw/workspace/memory/, skills=~/SiliconLegion/skills/, scripts=~/SiliconLegion/scripts/
+
+## 2026-02-01 新增
+
+### 用户身份确认
+- 用户名：**Darwin**（真实姓名：袁柏文）
+- 飞书显示名是袁柏文，没问题
+
+### 系统架构认知
+- OpenClaw 是 **Node.js** 应用，不是 Python
+- 之前的 hook 代码方案放弃（不画蛇添足）
+- AI 收到 systemEvent 会自动执行，无需额外 hook
+
+### 飞书配置
+- appId: cli_a9f6288c15391cc8
+- appSecret: vLinW7CaUdkpOdFbN8VMRcrK7gdAcXS4
+- 飞书通道已生效，可接收碎碎念
+- feishu_doc 插件已加载（10 个工具）
+
+### Heartbeat 机制
+- 回复包含 `HEARTBEAT_OK` 会静默消息
+- 如果需要可见回复，不要加 HEARTBEAT_OK
+
+### 记忆存档任务（2026-02-01 更新）
+- system text 已优化，去掉"无新内容则回复 HEARTBEAT_OK"
+- 改为"无论是否有新内容，都回复确认"
+- 强制 AI 执行所有步骤
+
+### 飞书配置分离原则（2026-02-01 更新）
+- **飞书通道** = 接收/发送消息，跟 Darwin 对话 → 配置在 openclaw.json
+- **飞书文档 API** = 读写多维表格、文档 → feishu_doc 插件内置配置
+- **两者是独立系统**，各用各的凭证，不需要统一
+- 不要误报"配置不一致"错误
+
+### 碎碎念表配置（2026-02-01 新增）
+| 配置项 | 值 | 文件位置 |
+|--------|-----|----------|
+| app_id | cli_a9f6288c15391cc8 | ~/SiliconLegion/config/capture_idea_feishu.json |
+| app_secret | vLinW7CaUdkpOdFbN8VMRcrK7gdAcXS4 | ~/SiliconLegion/config/capture_idea_feishu.json |
+| app_token | XBQVbI244apqocsNKDTcEMJZn6b | ~/SiliconLegion/config/capture_idea_feishu.json |
+| table_id | tblOD2P5pWcw8L2L | ~/SiliconLegion/config/capture_idea_feishu.json |
+| 状态字段 | 当前状态 | - |
+| 内容字段 | 老板口述 | - |
+| 链接字段 | 脚本文档 | - |
+| 提示词模板 | ~/SiliconLegion/prompts/darwin_script_master.md | 脚本生成 Prompt |
+
+### 视频工作流配置（2026-02-01 新增）
+| 配置项 | 路径 | 说明 |
+|--------|------|------|
+| 提示词模板 | ~/SiliconLegion/prompts/darwin_script_master.md | 脚本生成 Prompt |
+| 飞书配置 | ~/SiliconLegion/config/capture_idea_feishu.json | 碎碎念表凭证 |
+| 输出目录 | ~/SiliconLegion/scripts/ | 自动化脚本存放 |
+| 媒体目录 | ~/SiliconLegion/media/ | 视频素材存储 |
+
+ === MISTAKES === # memory/mistakes.md - 尸检报告
+
+记录每次失败任务的原因与改进方案。
+
+---
+
+## 更新日志
+
+### 2026-01-30 (初始化)
+- 创建 mistakes.md
+
+---
+
+## 失败记录模板
+
+```markdown
+## [Post-Mortem] 任务 ID: xxx
+**时间**: YYYY-MM-DD
+**任务**: 描述
+**失败原因**: 
+**根因分析**:
+**改进方案**:
+**预防措施** (写入 skills/rules.md):
+```
+
+---
+
+## 历史记录
+
+暂无失败记录。
+
+每次失败后，请按模板添加记录。
+ - [2026-02-01 14:42:39] - 脚本被覆盖后丢失原有功能(daily-reflection.py → 入队模式)
+- worker.py仍期望init_report()但函数不存在
+- EVOLUTION_REPORT.md路径确认: ~/.openclaw/workspace/
+
+ === PENDING === {}
+
+ === CONTEXT === 
+
+
+stderr:
+
+============================================================
+🚀 硬编码任务执行: 记忆存档
+⏰ 时间: 2026-02-02T04:00:00.833979
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 记忆存档...
+✅ 记忆存档 完成
+
+============================================================
+✅ 任务完成
+============================================================

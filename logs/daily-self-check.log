@@ -53,3 +53,29 @@ Traceback (most recent call last):
   File "/Users/darwindylan1haoji/SiliconLegion/src/infrastructure/task_queue.py", line 29, in _init_db
     conn = sqlite3.connect(self.db_path)
 sqlite3.OperationalError: unable to open database file
+
+============================================================
+时间: 2026-02-02T08:00:00.723519
+任务: self-check
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/daily-self-check.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 每日自检
+⏰ 时间: 2026-02-02T08:00:00.373545
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 每日自检...
+❌ 每日自检 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/daily-self-check.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================

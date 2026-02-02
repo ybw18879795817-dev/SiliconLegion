@@ -1,0 +1,26 @@
+{
+  "feishu": {
+    "app_id": "cli_a9f6288c15391cc8",
+    "app_secret": "vLinW7CaUdkpOdFbN8VMRcrK7gdAcXS4",
+    "app_token": "XBQVbI244apqocsNKDTcEMJZn6b",
+    "table_id": "tblOD2P5pWcw8L2L"
+  },
+  "fields": {
+    "status_field": "当前状态",
+    "status_value": "💡 灵感录入",
+    "content_field": "老板口述",
+    "script_link_field": "脚本文档",
+    "new_status": "👮 待审核"
+  },
+  "prompt": {
+    "template_path": "~/SiliconLegion/prompts/darwin_script_master.md"
+  },
+  "llm": {
+    "provider": "minimax",
+    "model": "MiniMax-M2.1"
+  },
+  "webhook": {
+    "enabled": true,
+    "path": "/webhook/feishu/script-workflow"
+  }
+}

@@ -4,3 +4,29 @@
 === 📊 每日复盘任务入队 (2026-02-01 01:00:01.037428) ===
 ✅ 复盘任务已加入队列，即刻退出。
    实际执行由后台 worker.py 处理
+
+============================================================
+时间: 2026-02-02T01:00:00.736115
+任务: reflection
+返回码: 2
+stdout:
+
+stderr:
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/daily-reflection.py': [Errno 2] No such file or directory
+
+============================================================
+🚀 硬编码任务执行: 每日复盘
+⏰ 时间: 2026-02-02T01:00:00.481467
+============================================================
+
+[1/2] 执行启动协议...
+✅ 启动协议执行成功
+
+[2/2] 执行任务: 每日复盘...
+❌ 每日复盘 失败
+错误: /Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/darwindylan1haoji/SiliconLegion/scripts/scripts/daily-reflection.py': [Errno 2] No such file or directory
+
+
+============================================================
+✅ 任务完成
+============================================================
